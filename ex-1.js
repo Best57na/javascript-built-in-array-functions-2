@@ -374,3 +374,13 @@ const bills = [
 ];
 
 // Start coding here
+
+console.log(bills[0].total)
+
+function calculateTotalBills(array){
+  let totalBills = array.reduce((acc, bill) => acc + bill.total, 0);
+  return `Total bill transaction is ${totalBills}`
+}
+
+
+console.log(calculateTotalBills(bills))
