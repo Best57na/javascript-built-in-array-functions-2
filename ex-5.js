@@ -1,7 +1,11 @@
 let crimeRecordNames = ["Theodora Milenko", "Tinashe Benigno", "Mahalia Priyanka", "Maisy Sudhir"];
 
-function searchCrimeRecord(name) {
-  // Start coding here
+const searchCrimeRecord = (name) => {
+  const found = crimeRecordNames.includes(name)
+
+  return found
+    ? `${name} has crime record !!!`
+    : `${name} has no crime record`
 }
 
 //ผลลัพธ์ที่ควรได้จาก Example case
